@@ -121,7 +121,7 @@ namespace STLBFGS {
             }
 
             double gmax_ = 0.;
-#if defined(_OPENMP) && _OPENMP>=200805
+#if defined(_OPENMP) && _OPENMP>=201107
 #pragma omp parallel for reduction(max:gmax_)
 #endif
             for (int j=0; j<n; j++)
